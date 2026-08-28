@@ -1,0 +1,2 @@
+project,repository_count,repositories,threshold,selected,reason
+demo,4,"arch,gentoo,homebrew,nix_unstable",1,true,meets repository coverage threshold

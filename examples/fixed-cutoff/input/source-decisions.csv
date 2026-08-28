@@ -1,0 +1,2 @@
+project,github_repository,github_candidates,registry,source,release_count,status,reason
+demo,example/demo,example/demo,,,2,resolved,synthetic fixture release clock

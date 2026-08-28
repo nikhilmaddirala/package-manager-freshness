@@ -1,0 +1,6 @@
+project	repository	from_version	to_version	transition_at	resolution_seconds	source_url	source_revision
+demo	arch	0.9.0	1.0.0	2026-01-01T12:00:00+00:00	600	https://repology.org/project/demo/versions	fixture-arch-1
+demo	gentoo	0.9.0	1.0.0	2026-01-03T00:00:00+00:00	600	https://repology.org/project/demo/versions	fixture-gentoo-1
+demo	homebrew	0.9.0	1.0.0	2026-01-02T06:00:00+00:00	600	https://repology.org/project/demo/versions	fixture-homebrew-1
+demo	homebrew	1.0.0	1.2.0	2026-01-20T00:00:00+00:00	600	https://repology.org/project/demo/versions	fixture-homebrew-2
+demo	nix_unstable	0.9.0	1.0.0	2026-01-02T00:00:00+00:00	600	https://repology.org/project/demo/versions	fixture-nix-1

@@ -1,0 +1,5 @@
+project,repository,version,released_at,provenance,source_url
+demo,arch,1.1.0,2026-01-10T00:00:00+00:00,synthetic_fixture,https://example.invalid/demo/releases/1.1.0
+demo,gentoo,1.1.0,2026-01-10T00:00:00+00:00,synthetic_fixture,https://example.invalid/demo/releases/1.1.0
+demo,homebrew,1.1.0,2026-01-10T00:00:00+00:00,synthetic_fixture,https://example.invalid/demo/releases/1.1.0
+demo,nix_unstable,1.1.0,2026-01-10T00:00:00+00:00,synthetic_fixture,https://example.invalid/demo/releases/1.1.0

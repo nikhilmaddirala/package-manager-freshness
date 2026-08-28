@@ -1,0 +1,11 @@
+{
+  "start": "2026-01-01T00:00:00+00:00",
+  "cutoff": "2026-02-01T00:00:00+00:00",
+  "project_decisions": 1,
+  "selected_projects": 1,
+  "transitions": 5,
+  "transition_source": "repology_observation_stream",
+  "transition_resolution_seconds": 600,
+  "unadopted_releases": 4,
+  "repositories": 4
+}

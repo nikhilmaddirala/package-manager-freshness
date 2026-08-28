@@ -1,0 +1,5 @@
+repository,package_manager_transitions,scored_transitions,unscored_transitions,unadopted_releases,p10_lag_hours,p25_lag_hours,p50_lag_hours,p75_lag_hours,p90_lag_hours
+arch,1,1,0,1,12.0,12.0,12.0,12.0,12.0
+gentoo,1,1,0,1,48.0,48.0,48.0,48.0,48.0
+homebrew,2,1,1,1,30.0,30.0,30.0,30.0,30.0
+nix_unstable,1,1,0,1,24.0,24.0,24.0,24.0,24.0

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "errors": [],
+  "top100_rows": 100,
+  "selected_repositories": 4,
+  "projects": 1,
+  "selected_projects": 1,
+  "release_rows": 2,
+  "transition_rows": 5
+}

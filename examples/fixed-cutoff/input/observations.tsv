@@ -1,0 +1,10 @@
+project	repository	version	observed_at	event_type	resolution_seconds	source_revision
+demo	homebrew	0.9.0	2026-01-01T00:00:00+00:00	uptodate	600	fixture-homebrew-0
+demo	homebrew	1.0.0	2026-01-02T06:00:00+00:00	uptodate	600	fixture-homebrew-1
+demo	homebrew	1.2.0	2026-01-20T00:00:00+00:00	uptodate	600	fixture-homebrew-2
+demo	arch	0.9.0	2026-01-01T00:00:00+00:00	uptodate	600	fixture-arch-0
+demo	arch	1.0.0	2026-01-01T12:00:00+00:00	uptodate	600	fixture-arch-1
+demo	nix_unstable	0.9.0	2026-01-01T00:00:00+00:00	uptodate	600	fixture-nix-0
+demo	nix_unstable	1.0.0	2026-01-02T00:00:00+00:00	uptodate	600	fixture-nix-1
+demo	gentoo	0.9.0	2026-01-01T00:00:00+00:00	uptodate	600	fixture-gentoo-0
+demo	gentoo	1.0.0	2026-01-03T00:00:00+00:00	uptodate	600	fixture-gentoo-1
