@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Full-data acquisition and generated reports stay outside the repository.
+acquisition/
+reports/
+run-output/
